@@ -1,0 +1,19 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Hardhat
+cache/
+artifacts/
+
+# Env
+.env
+
+# React
+frontend/node_modules/
+frontend/build/
+
+# OS
+.DS_Store
